@@ -1,0 +1,32 @@
+.app-root {
+  width: 1280px;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100svh;
+  border-left: 1px solid #eee;
+  border-right: 1px solid red;
+}
+
+h1 {
+  padding-top: 30px;
+  text-align: center;
+}
+
+ul {
+  margin: 30px;
+  list-style-type: none;
+}
+
+li {
+  border: 1px solid #c7c7c7;
+  padding: 5px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+.pagination li {
+  padding: 7px;
+}
